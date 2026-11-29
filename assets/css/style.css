@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 :root{
     --clr-primary: #330659;
     --clr-black: #191919;
@@ -31,4 +33,95 @@ header nav a{
     font-size: 16px;
     font-weight: 500;
     text-decoration: none;
+}
+
+@media screen  and (min-width: 1024px){
+    header nav{
+        display: flex;
+    }
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+}
+#home{
+    align-items: start;
+    justify-content: center;
+    height: 700px;
+    padding: 0;
+}
+.home-cta{
+    padding-inline: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.5rem;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
+        url('../img/ravena.jpg');
+    background-repeat: no-repeat;
+    background-position: rem;
+    background-size: 300px;
+    height: 300px;    
+    width: 240px;  
+    border-radius: 50%;
+}
+
+#home > img{
+    display: none;
+}
+
+.home-heading{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.home-heading > h1{
+    font-size: 24px;
+    line-height: 150%;
+    font-weight: 500;
+    margin: 0;
+}
+
+.home-heading > p{
+    line-height: 150%;
+    margin: 0;
+}
+
+.btn{
+    background-color: var(--clr-primary);
+    width: fit-content;/*faz com que um elemento ocupe apenas a largura necessária para caber o conteúdo interno*/
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-size: 14px;
+    color: var(--clr-white);
+    text-decoration: none;
+    transition: transform 150ms; /*usa com o hover */
+}
+.btn:hover{
+    transform: scale(1.02); /*aumenta o botao quando passa por cima*/
+    /*transform: translate(2rem,2rem); o botao se mexe*/
+}
+.btn i{
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--clr-white);
+}
+@media screen and (min-width: 1024px){
+    #home{
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+    }
+    #home > img{
+        display: block;
+        height: 300px;    
+        width: 300px;  
+        border-radius: 50%;
+        background-repeat: no-repeat;
+    }
+    .home-cta{
+        background: none;
+    }
 }
