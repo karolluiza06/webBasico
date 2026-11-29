@@ -46,6 +46,15 @@ section{
     flex-direction: column;
     padding: 2rem 1.5rem;
 }
+
+section h2{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 150%;
+    text-transform: uppercase;
+    
+}
+
 #home{
     align-items: start;
     justify-content: center;
@@ -97,6 +106,7 @@ section{
     font-size: 14px;
     color: var(--clr-white);
     text-decoration: none;
+    gap: 0.5rem;
     transition: transform 150ms; /*usa com o hover */
 }
 .btn:hover{
@@ -125,3 +135,59 @@ section{
         background: none;
     }
 }
+
+#sobre{
+    gap: 1rem;
+    background-color: var(--clr-black);
+    color: var(--clr-white);
+    
+}
+
+.mobile-sobre > img{
+    border-radius: 50px;
+    width: 100%;
+}
+
+.sobre-link{
+    display: flex; 
+    width: 100%;
+    gap: 1.5rem;
+}
+.sobre-link i{
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--clr-white);
+}
+
+.desktop-sobre{
+    display: none;
+}
+
+.w-100{
+    width: 100%;
+}
+
+.desktop-sobre img{
+    max-width: 460px;
+    border-radius: 50px;
+}
+.sobre-left{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+@media screen and (min-width: 1024px){
+    .mobile-sobre{
+        display: none;
+    }
+    .desktop-sobre{
+        display: flex;
+        gap: 92px;
+    }
+    .desktop-sobre h2{
+        margin: 0;
+    }
+   
+    
+}
+
