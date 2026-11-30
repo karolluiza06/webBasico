@@ -18,6 +18,8 @@ header{
     color: var(--clr-white);
     padding: 1rem 1.5rem;
     box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) ; /*sombra que o header tem*/
+    max-width: 1180px;
+    margin: 0 auto;
 }
 header h1{
     font-size: 22px;
@@ -52,6 +54,14 @@ section h2{
     font-weight: 500;
     line-height: 150%;
     text-transform: uppercase;
+    
+}
+
+@media screen and (min-width:1024px){
+    section{
+        max-width: 1180px;
+        margin: 0 auto;
+    }
     
 }
 
@@ -99,6 +109,8 @@ section h2{
 }
 
 .btn{
+    display: inline-flex;
+    align-items: center;
     background-color: var(--clr-primary);
     width: fit-content;/*faz com que um elemento ocupe apenas a largura necessária para caber o conteúdo interno*/
     padding: 0.75rem 1rem;
@@ -118,6 +130,18 @@ section h2{
     line-height: 1;
     color: var(--clr-white);
 }
+
+.w-100{
+    width: 100%;
+}
+
+.bg-dark{
+    background-color: var(--clr-black);
+}
+.bg-primary{
+    background-color: var(--clr-primary);
+}
+
 @media screen and (min-width: 1024px){
     #home{
         flex-direction: row;
@@ -161,10 +185,6 @@ section h2{
 
 .desktop-sobre{
     display: none;
-}
-
-.w-100{
-    width: 100%;
 }
 
 .desktop-sobre img{
@@ -314,4 +334,66 @@ section h2{
         grid-template-columns: repeat(3, max-content);
     }
     
+}
+
+
+#contato{
+    gap: 3rem;
+    padding-block: 4rem;
+}
+#contato > h2{
+    margin: 0;
+}
+#contato > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#contato > ul > li{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#contato > ul > li{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#contato > ul > li i{
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--clr-black);
+}
+
+#contato > ul > li a{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--clr-black);
+    text-decoration: none;
+}
+
+#contato a{
+    color: var(--clr-black);
+    text-decoration: none;
+}
+
+#contato > cite{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-style: normal;
+}
+
+@media screen and (min-width: 1024px) {
+    #contato{
+        text-align: center;
+    }
 }
