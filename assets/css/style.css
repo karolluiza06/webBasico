@@ -203,6 +203,14 @@ section h2{
     .desktop-sobre h2{
         margin: 0;
     } 
+    .sobre-link{
+        flex-wrap: nowrap;
+    }
+    .sobre-link .btn{
+        flex: 1 1 0;
+        min-width: 0;
+        justify-content: center;
+    }
 }
 
 #projetos{
