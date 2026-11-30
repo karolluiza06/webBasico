@@ -125,11 +125,6 @@ section h2{
     transform: scale(1.02); /*aumenta o botao quando passa por cima*/
     /*transform: translate(2rem,2rem); o botao se mexe*/
 }
-.btn i{
-    font-size: 1.1rem;
-    line-height: 1;
-    color: var(--clr-white);
-}
 
 .w-100{
     width: 100%;
@@ -176,6 +171,7 @@ section h2{
     display: flex; 
     width: 100%;
     gap: 1.5rem;
+    flex-wrap: wrap;
 }
 .sobre-link i{
     font-size: 1.1rem;
@@ -265,6 +261,7 @@ section h2{
     margin: 0;
     gap: 1rem;
     padding: 0;
+    flex-wrap: wrap;
 }
 
 .servicos-list > li{
@@ -396,4 +393,26 @@ section h2{
     #contato{
         text-align: center;
     }
+}
+
+footer{
+    background-color: var(--clr-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 1.5rem;
+}
+
+footer a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--clr-white);
+    font-size: 16px;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+footer img{
+    height: 24px;
 }
