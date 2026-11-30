@@ -197,12 +197,12 @@ section h2{
     background-color: var(--clr-black);
     color: var(--clr-white);
     padding: 1.25rem;
-    border-radius: 4px;
+    border-radius: 25px;
     max-width: 300px;
 }
 .card > img{
     width: 100%;
-    border-radius: 6px;
+    border-radius: 25px;
 }
 
 .card > h3{
@@ -226,4 +226,92 @@ section h2{
         flex-wrap: wrap;
         justify-content: center;
     }
+}
+
+
+#servicos{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    color: var(--clr-white);
+    background-color: var(--clr-black);
+}
+
+.servicos-list{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch; /* Padrão: todos os cards ficam com a mesma altura */
+    list-style: none;
+    margin: 0;
+    gap: 1rem;
+    padding: 0;
+}
+
+.servicos-list > li{
+    background-color: var(--clr-primary);
+    padding: 1rem;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 15px;
+}
+
+.conhecimentos-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+.conhecimentos-list > li{
+    background-color: var(--clr-primary);
+    border-radius: 15px;
+    padding: 1rem;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 96px;
+    height: 96px;
+}
+
+.conhecimentos-list > li i {
+    font-size: 3.5rem;
+    line-height: 1;
+}
+
+.conhecimentos-list > li img {
+    width: 3.5rem;
+    height: 3.5rem;
+    display: block;
+}
+
+@media screen and (min-width: 1024px) {
+    #servicos{
+        flex-direction: row;
+
+    }
+    #servicos > div{
+        flex-basis: 50%;
+    }
+    .servicos-list{
+        flex-direction: column;
+        
+    }
+    .servicos-list > li{
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        max-width: 320px;
+        height: 64px;
+        
+    }
+    .conhecimentos-list {
+        display: grid;
+        grid-template-columns: repeat(3, max-content);
+    }
+    
 }
